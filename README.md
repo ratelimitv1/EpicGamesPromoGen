@@ -1,5 +1,7 @@
-# Epic Games Discord Promo Generator
+Epic Games Discord Promo Generator
+
 An advanced Epic Games automation utility designed to automatically create Epic Games accounts, solve captchas, fetch OTP codes from mail providers, and claim Discord promotional rewards efficiently. Supports multi-threading, proxy rotation, custom IMAP mail servers, and automated purchase workflows for large-scale promo generation operations.
+
 Features
 Automatic Epic Games account creation
 Discord promo claiming automation
@@ -41,17 +43,26 @@ npm
 Windows OS recommended
 Google Chrome / Chromium
 Installation
+
 Clone the repository:
+
 git clone <your-repo-url>
 cd <your-folder>
+
 Install Node.js dependencies:
+
 npm install
+
 Install Python dependencies:
+
 pip install -r requirements.txt
 Configuration
 input/config.json
+
 Controls API settings, proxy usage, captcha solving, and mail configuration.
+
 Example:
+
 {
   "clientKey": "YOUR_API_KEY",
   "apiBaseUrl": "https://api.example.com",
@@ -59,33 +70,26 @@ Example:
   "nopechaKey": "YOUR_NOPECHA_KEY",
   "useProxy": true
 }
-Key
-Type
-Description
-clientKey
-string
-API key for mail/account provider
-apiBaseUrl
-string
-Mail/account API base URL
-useAdb
-boolean
-Enable ADB airplane reset
-nopechaKey
-string
-NopeCHA captcha solver API key
-useProxy
-boolean
-Enable or disable proxies
+Key	Type	Description
+clientKey	string	API key for mail/account provider
+apiBaseUrl	string	Mail/account API base URL
+useAdb	boolean	Enable ADB airplane reset
+nopechaKey	string	NopeCHA captcha solver API key
+useProxy	boolean	Enable or disable proxies
 proxies.txt
+
 One proxy per line.
+
 Supported formats:
+
 ip:port
 ip:port:user:pass
 http://ip:port
 http://user:pass@ip:port
 Mail Providers
+
 Supports two mail modes:
+
 1. Hotmail / Outlook API
 Purchases mail accounts automatically
 Fetches Epic Games OTP codes
@@ -96,15 +100,20 @@ Automatic mailbox creation
 OTP extraction from incoming mails
 Supports mail.boostcord.shop style servers
 Captcha Solving
+
 Integrated with NopeCHA extension.
+
 Features:
+
 Automatic hCaptcha solving
 Chromium extension auto-download
 API key integration
 Automatic captcha detection
 Running
 node bot.js
+
 Optional puller utility:
+
 python puller.py
 Workflow
 Creates or purchases email accounts
@@ -123,8 +132,11 @@ output/
 
 promo.txt
 success.txt
+
 Contains successfully generated/claimed accounts.
+
 Format:
+
 email:password
 Notes
 Stable residential proxies are recommended.
@@ -137,4 +149,5 @@ Failed OTP requests retry automatically.
 Multi-threading improves generation speed significantly.
 ADB reset can be enabled for mobile tethering workflows.
 Disclaimer
+
 This project is intended for educational and authorized usage only. Users are solely responsible for complying with Epic Games, Discord, and all applicable platform Terms of Service and applicable laws. The author assumes no liability for misuse.
